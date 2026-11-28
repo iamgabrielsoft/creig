@@ -244,7 +244,3 @@ CreigPlay-x86_64-v<version>-framework.zip
 ## License
 
 Released under the [MIT License](LICENSE).
-
-<div align="center">
-  <sub>Built with ♫ for people who like their lyrics close.</sub>
-</div>
