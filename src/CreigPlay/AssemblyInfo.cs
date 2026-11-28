@@ -4,9 +4,6 @@ using System.Windows;
 [assembly: InternalsVisibleTo("CreigPlay.Lyrics.Tests")]
 
 [assembly: ThemeInfo(
-    ResourceDictionaryLocation.None,           
-                                              
-                                                
-    ResourceDictionaryLocation.SourceAssembly  
-                                            
+    ResourceDictionaryLocation.None,
+    ResourceDictionaryLocation.SourceAssembly
 )]
