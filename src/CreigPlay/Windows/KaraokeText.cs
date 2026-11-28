@@ -1,11 +1,11 @@
 using System.Diagnostics;
 using System.Globalization;
 using System.Windows;
-using Control = System.Windows.Controls.Control;
 using System.Windows.Media;
 using CreigPlay.Playback;
-using Point = System.Windows.Point;
 using Brush = System.Windows.Media.Brush;
+using Control = System.Windows.Controls.Control;
+using Point = System.Windows.Point;
 
 namespace CreigPlay.Windows;
 
@@ -84,7 +84,8 @@ public sealed class KaraokeText : Control
             new Typeface(FontFamily, FontStyle, FontWeight, FontStretch), FontSize,
             Foreground, VisualTreeHelper.GetDpi(this).PixelsPerDip)
         {
-            MaxTextWidth = width, TextAlignment = TextAlignment.Center
+            MaxTextWidth = width,
+            TextAlignment = TextAlignment.Center
         };
         _words.Clear();
         _lane = null;

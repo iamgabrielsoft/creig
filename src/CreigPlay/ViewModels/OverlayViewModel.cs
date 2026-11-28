@@ -233,7 +233,7 @@ public sealed class OverlayViewModel : ObservableObject
 
     public double TranslationFontSize => Math.Round(FontSize * 0.6, 1);
 
-    public string ResolvedFontFamily =>$"{FontFamilyName}, Global User Interface";
+    public string ResolvedFontFamily => $"{FontFamilyName}, Global User Interface";
 
     public double OverlayWidth
     {
@@ -521,9 +521,12 @@ public sealed class OverlayViewModel : ObservableObject
     {
         // Never allow an empty provider/status frame to remove the visible drag target.
         if (string.IsNullOrWhiteSpace(frame.CurrentLine))
-            frame = frame with { CurrentLine = frame.ActiveLyric is not null ? "♪" :
+            frame = frame with
+            {
+                CurrentLine = frame.ActiveLyric is not null ? "♪" :
                 string.IsNullOrWhiteSpace(frame.Track) ? Loc.T("Overlay_NoLyrics_Hint") : $"{frame.Artist} · {frame.Track}",
-                ActiveLyric = null };
+                ActiveLyric = null
+            };
         if (frame.Duration > TimeSpan.Zero)
         {
             var lyricKey = $"{frame.Artist}\n{frame.Track}";
