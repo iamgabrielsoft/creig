@@ -1,0 +1,15 @@
+PackageIdentifier: CreigPlay.CreigPlay
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: CreigPlay
+PackageName: CreigPlay
+License: MIT
+ShortDescription: Lightweight Windows desktop floating lyrics overlay with Spotify and YouTube Music support.
+Tags:
+  - lyrics
+  - spotify
+  - youtube-music
+  - desktop-overlay
+  - karaoke
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0

@@ -1,0 +1,9 @@
+{
+  "playbackSource": "Spotify",
+  "fontSize": 34,
+  "overlayWidth": 820,
+  "overlayPlacement": "Bottom",
+  "opacity": 0.92,
+  "textColor": "#FFFFFF",
+  "glowEnabled": true
+}

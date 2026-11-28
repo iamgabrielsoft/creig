@@ -1,0 +1,12 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Color x:Key="TokenNeutral900">#FF101218</Color>
+    <Color x:Key="TokenNeutral800">#FF181B24</Color>
+    <Color x:Key="TokenNeutral700">#FF242936</Color>
+    <Color x:Key="TokenNeutral500">#FF6B7280</Color>
+    <Color x:Key="TokenNeutral300">#FFD1D5DB</Color>
+    <Color x:Key="TokenBrandGreen">#FF1ED760</Color>
+    <Color x:Key="TokenBrandCyan">#FF5CE1E6</Color>
+    <Color x:Key="TokenBrandGold">#FFFFD166</Color>
+    <Color x:Key="TokenBrandRose">#FFFF6B9D</Color>
+</ResourceDictionary>

@@ -1,0 +1,14 @@
+{
+  "timestamp": 1730000020000,
+  "progress_ms": 5000,
+  "is_playing": true,
+  "currently_playing_type": "ad",
+  "item": null,
+  "device": {
+    "id": "dev_001",
+    "name": "Desktop Studio",
+    "type": "Computer",
+    "is_active": true,
+    "volume_percent": 70
+  }
+}

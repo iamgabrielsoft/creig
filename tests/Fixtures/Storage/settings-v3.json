@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 3,
+  "settings": {
+    "playbackSource": "YouTubeMusic",
+    "language": "en-US",
+    "fontSize": 32,
+    "fontFamilyName": "Segoe UI Variable",
+    "overlayWidth": 820,
+    "overlayPlacement": "Top",
+    "opacity": 0.88,
+    "textColor": "#1DB954",
+    "glowEnabled": true,
+    "alwaysOnTop": true
+  },
+  "savedAtUtc": "2025-06-01T00:00:00Z"
+}

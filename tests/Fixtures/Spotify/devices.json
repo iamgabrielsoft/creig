@@ -1,0 +1,6 @@
+{
+  "devices": [
+    { "id": "dev_001", "name": "Desktop Studio", "type": "Computer", "is_active": true, "volume_percent": 75 },
+    { "id": "dev_002", "name": "Living Room Speaker", "type": "Speaker", "is_active": false, "volume_percent": 40 }
+  ]
+}

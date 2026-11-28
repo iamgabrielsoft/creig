@@ -1,0 +1,8 @@
+<UserControl x:Class="CreigPlay.Controls.PlaybackSourceSwitcherControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <StackPanel Orientation="Horizontal">
+        <RadioButton Content="Spotify" IsChecked="{Binding IsSpotifySelected}" Margin="0,0,10,0" />
+        <RadioButton Content="YouTube Music" IsChecked="{Binding IsYouTubeMusicSelected}" />
+    </StackPanel>
+</UserControl>

@@ -1,0 +1,6 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Geometry x:Key="IconTypographyGeometry">M 4,7 V 4 H 20 V 7 M 12,4 V 20 M 9,20 H 15</Geometry>
+    <Geometry x:Key="IconBilingualGeometry">M 4,8 H 12 M 8,5 V 8 C 8,12 6,15 3,17 M 14,19 L 17.5,10 L 21,19 M 15.2,16 H 19.8</Geometry>
+    <Geometry x:Key="IconSyncedLyricsGeometry">M 4,7 H 20 M 4,12 H 16 M 4,17 H 12</Geometry>
+</ResourceDictionary>

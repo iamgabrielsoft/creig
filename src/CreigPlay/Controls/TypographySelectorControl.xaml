@@ -1,0 +1,12 @@
+<UserControl x:Class="CreigPlay.Controls.TypographySelectorControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <StackPanel>
+        <ComboBox ItemsSource="{Binding Presets}"
+                  DisplayMemberPath="DisplayName"
+                  SelectedValuePath="FamilyName"
+                  SelectedValue="{Binding FontFamilyName, Mode=TwoWay}"
+                  Margin="0,0,0,6" />
+        <Slider Minimum="18" Maximum="96" Value="{Binding FontSize, Mode=TwoWay}" />
+    </StackPanel>
+</UserControl>

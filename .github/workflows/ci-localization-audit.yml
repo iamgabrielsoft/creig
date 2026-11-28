@@ -1,0 +1,22 @@
+name: Localization Audit
+
+on:
+  push:
+    paths:
+      - "src/CreigPlay.Localization/**"
+      - "tools/verify-locales.py"
+  pull_request:
+    paths:
+      - "src/CreigPlay.Localization/**"
+      - "tools/verify-locales.py"
+
+jobs:
+  audit-locales:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify locale parity
+        run: python3 tools/verify-locales.py

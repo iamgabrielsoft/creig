@@ -1,0 +1,14 @@
+{
+  "product": "CreigPlay",
+  "primaryAccent": "#1DB954",
+  "assets": {
+    "mark": "Assets/Brand/logo-mark.svg",
+    "wordmark": "Assets/Brand/logo-wordmark.svg",
+    "monochrome": "Assets/Brand/logo-monochrome.svg",
+    "banner": "Assets/Brand/banner-header.svg",
+    "badges": [
+      "Assets/Brand/badge-karaoke.svg",
+      "Assets/Brand/badge-spotify.svg"
+    ]
+  }
+}

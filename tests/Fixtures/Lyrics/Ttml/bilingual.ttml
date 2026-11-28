@@ -1,0 +1,14 @@
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata">
+  <body>
+    <div>
+      <p begin="00:00:01.500" end="00:00:05.000">
+        <span begin="00:00:01.500" end="00:00:03.200">Sous les etoiles</span>
+        <span ttm:role="x-translation">Under the stars</span>
+      </p>
+      <p begin="00:00:05.500" end="00:00:09.000">
+        <span begin="00:00:05.500" end="00:00:07.800">La nuit commence</span>
+        <span ttm:role="x-translation">The night begins</span>
+      </p>
+    </div>
+  </body>
+</tt>

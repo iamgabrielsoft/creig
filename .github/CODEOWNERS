@@ -1,0 +1,10 @@
+* @SISUBEN
+/src/CreigPlay.Core/ @SISUBEN
+/src/CreigPlay.Lyrics/ @SISUBEN
+/src/CreigPlay.Playback/ @SISUBEN
+/src/CreigPlay.Storage/ @SISUBEN
+/src/CreigPlay.Presentation/ @SISUBEN
+/src/CreigPlay.Localization/ @SISUBEN
+/.github/ @SISUBEN
+/build/ @SISUBEN
+/installer/ @SISUBEN

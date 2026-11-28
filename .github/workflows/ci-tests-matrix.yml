@@ -1,0 +1,34 @@
+name: Cross-Platform Test Matrix
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  test-libraries:
+    strategy:
+      fail-fast: false
+      matrix:
+        os:
+          - ubuntu-latest
+          - windows-latest
+        project:
+          - tests/CreigPlay.Core.Tests/CreigPlay.Core.Tests.csproj
+          - tests/CreigPlay.Lyrics.UnitTests/CreigPlay.Lyrics.UnitTests.csproj
+          - tests/CreigPlay.Playback.Tests/CreigPlay.Playback.Tests.csproj
+          - tests/CreigPlay.Storage.Tests/CreigPlay.Storage.Tests.csproj
+          - tests/CreigPlay.Presentation.Tests/CreigPlay.Presentation.Tests.csproj
+          - tests/CreigPlay.Localization.Tests/CreigPlay.Localization.Tests.csproj
+          - tests/CreigPlay.Integration.Tests/CreigPlay.Integration.Tests.csproj
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Test project
+        run: dotnet test ${{ matrix.project }} --configuration Release --settings coverlet.runsettings

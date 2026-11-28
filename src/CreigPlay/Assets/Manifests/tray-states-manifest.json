@@ -1,0 +1,8 @@
+{
+  "states": [
+    { "state": "Playing", "icon": "Assets/Brand/tray-playing.svg" },
+    { "state": "Paused", "icon": "Assets/Brand/tray-paused.svg" },
+    { "state": "Locked", "icon": "Assets/Brand/tray-locked.svg" },
+    { "state": "Disconnected", "icon": "Assets/Brand/tray-disconnected.svg" }
+  ]
+}

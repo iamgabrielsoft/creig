@@ -1,0 +1,4 @@
+[ti:Harbor Echo]
+[ar:Solstice]
+[offset:250]
+[2000,2800]<0,700,0>Waves <700,1000,0>meet <1700,1100,0>stone

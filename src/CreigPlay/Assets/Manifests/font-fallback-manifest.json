@@ -1,0 +1,10 @@
+{
+  "defaultFamily": "Segoe UI Variable",
+  "presets": [
+    { "id": "segoe-ui", "family": "Segoe UI Variable", "fallbacks": ["Segoe UI", "Arial"] },
+    { "id": "cascadia", "family": "Cascadia Mono", "fallbacks": ["Consolas", "Courier New"] },
+    { "id": "inter", "family": "Inter", "fallbacks": ["Segoe UI", "Helvetica Neue"] },
+    { "id": "bahnschrift", "family": "Bahnschrift", "fallbacks": ["Segoe UI", "Arial"] },
+    { "id": "georgia", "family": "Georgia", "fallbacks": ["Cambria", "Times New Roman"] }
+  ]
+}

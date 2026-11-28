@@ -1,0 +1,9 @@
+WEBVTT
+
+cue-1
+00:00:01.200 --> 00:00:04.000 align:center line:85%
+Positioned cue at bottom
+
+cue-2
+00:00:04.500 --> 00:00:07.800 align:center
+Second positioned cue

@@ -1,0 +1,6 @@
+Line one of the first stanza
+
+Line two after blank gap
+
+
+Line three after double gap

@@ -1,0 +1,8 @@
+1
+00:00:02,000 --> 00:00:06,000
+Top half of the chorus
+Bottom half of the chorus
+
+2
+00:00:07,250 --> 00:00:11,500
+Closing phrase in the dark

@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "description": "Lightweight Windows desktop floating lyrics overlay with Spotify and YouTube Music support.",
+  "homepage": "https://github.com/iamgabrielsoft/creigplay",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/iamgabrielsoft/creigplay/releases/download/v1.0.0/CreigPlay-1.0.0-win-x64-portable.zip",
+      "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  "bin": "CreigPlay.exe",
+  "shortcuts": [
+    [
+      "CreigPlay.exe",
+      "CreigPlay"
+    ]
+  ]
+}

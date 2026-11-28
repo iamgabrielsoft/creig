@@ -1,0 +1,30 @@
+core:
+  - changed-files:
+      - any-glob-to-any-file: "src/CreigPlay.Core/**"
+lyrics:
+  - changed-files:
+      - any-glob-to-any-file: "src/CreigPlay.Lyrics/**"
+playback:
+  - changed-files:
+      - any-glob-to-any-file: "src/CreigPlay.Playback/**"
+storage:
+  - changed-files:
+      - any-glob-to-any-file: "src/CreigPlay.Storage/**"
+presentation:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "src/CreigPlay.Presentation/**"
+          - "src/CreigPlay/**"
+localization:
+  - changed-files:
+      - any-glob-to-any-file: "src/CreigPlay.Localization/**"
+tests:
+  - changed-files:
+      - any-glob-to-any-file: "tests/**"
+ci:
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/**"
+          - "build/**"
+          - "tools/**"
+          - "installer/**"

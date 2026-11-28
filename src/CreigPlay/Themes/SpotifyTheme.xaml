@@ -1,0 +1,15 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Color x:Key="ThemeSurfaceColor">#EB121212</Color>
+    <Color x:Key="ThemeBorderColor">#331ED760</Color>
+    <Color x:Key="ThemePrimaryTextColor">#FFFFFFFF</Color>
+    <Color x:Key="ThemeSecondaryTextColor">#FFB3B3B3</Color>
+    <Color x:Key="ThemeAccentColor">#FF1ED760</Color>
+    <Color x:Key="ThemeDangerColor">#FFE5484D</Color>
+    <SolidColorBrush x:Key="ThemeSurfaceBrush" Color="{StaticResource ThemeSurfaceColor}" />
+    <SolidColorBrush x:Key="ThemeBorderBrush" Color="{StaticResource ThemeBorderColor}" />
+    <SolidColorBrush x:Key="ThemePrimaryTextBrush" Color="{StaticResource ThemePrimaryTextColor}" />
+    <SolidColorBrush x:Key="ThemeSecondaryTextBrush" Color="{StaticResource ThemeSecondaryTextColor}" />
+    <SolidColorBrush x:Key="ThemeAccentBrush" Color="{StaticResource ThemeAccentColor}" />
+    <SolidColorBrush x:Key="ThemeDangerBrush" Color="{StaticResource ThemeDangerColor}" />
+</ResourceDictionary>

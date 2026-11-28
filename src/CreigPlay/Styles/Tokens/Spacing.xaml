@@ -1,0 +1,9 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Thickness x:Key="TokenSpaceXs">4</Thickness>
+    <Thickness x:Key="TokenSpaceSm">8</Thickness>
+    <Thickness x:Key="TokenSpaceMd">12</Thickness>
+    <Thickness x:Key="TokenSpaceLg">16</Thickness>
+    <Thickness x:Key="TokenSpaceXl">24</Thickness>
+    <Thickness x:Key="TokenRowMargin">0,0,0,10</Thickness>
+</ResourceDictionary>

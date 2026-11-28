@@ -1,0 +1,20 @@
+{
+  "timestamp": 1730000010000,
+  "progress_ms": 88000,
+  "is_playing": false,
+  "currently_playing_type": "track",
+  "item": {
+    "id": "track_002",
+    "name": "Harbor Echo",
+    "duration_ms": 198000,
+    "album": { "id": "alb_002", "name": "Quiet Coast" },
+    "artists": [ { "id": "art_002", "name": "Solstice" } ]
+  },
+  "device": {
+    "id": "dev_001",
+    "name": "Desktop Studio",
+    "type": "Computer",
+    "is_active": true,
+    "volume_percent": 55
+  }
+}

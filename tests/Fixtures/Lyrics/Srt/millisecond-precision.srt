@@ -1,0 +1,7 @@
+1
+00:01:02,050 --> 00:01:05,999
+Minute boundary precision cue
+
+2
+01:00:00,000 --> 01:00:03,500
+Hour boundary precision cue

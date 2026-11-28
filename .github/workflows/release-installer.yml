@@ -1,0 +1,26 @@
+name: Release Installer
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+  workflow_dispatch:
+
+jobs:
+  build-installer:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Build Windows installer
+        shell: pwsh
+        run: ./build/package-installer.ps1
+      - name: Generate checksums
+        shell: pwsh
+        run: ./tools/generate-checksums.ps1 -Directory dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installer-win-x64
+          path: dist/*

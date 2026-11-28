@@ -1,0 +1,22 @@
+name: Code Quality
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  format-check:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Restore solution
+        run: dotnet restore CreigPlay.sln
+      - name: Verify code formatting
+        run: dotnet format CreigPlay.sln --verify-no-changes --no-restore

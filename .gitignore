@@ -1,0 +1,37 @@
+# ---------- Build outputs ----------
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# ---------- Release / packaging outputs ----------
+artifacts/
+publish/
+deploy/
+installer/Output/
+*.zip
+*.tar.gz
+
+# ---------- Legacy v1 leftovers (removed from repo, local only) ----------
+packages/
+
+# ---------- Runtime data (includes credentials, never commit) ----------
+lyrics_cache/
+spotify_session.json
+spotify-session.json
+
+# ---------- Local assistant state ----------
+.workbuddy-ai/
+
+# ---------- Unrelated local files (do not publish) ----------
+# snake_game is an unrelated C++ console game; keep it out of this repo.
+snake_game/
+# One-off KRC decryption probe scripts kept locally for reference only.
+tools/kugou-probe*.py
+
+# ---------- OS junk ----------
+.DS_Store
+Thumbs.db
+desktop.ini

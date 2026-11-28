@@ -1,0 +1,12 @@
+{
+  "swatches": [
+    { "id": "white", "label": "White", "hex": "#FFFFFF" },
+    { "id": "spotify-green", "label": "Spotify Green", "hex": "#1DB954" },
+    { "id": "cyan", "label": "Cyan", "hex": "#38BDF8" },
+    { "id": "gold", "label": "Gold", "hex": "#FACC15" },
+    { "id": "rose", "label": "Rose", "hex": "#FB7185" },
+    { "id": "lavender", "label": "Lavender", "hex": "#C084FC" },
+    { "id": "mint", "label": "Mint", "hex": "#34D399" },
+    { "id": "amber", "label": "Amber", "hex": "#F59E0B" }
+  ]
+}

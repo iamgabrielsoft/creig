@@ -1,0 +1,10 @@
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata">
+  <body>
+    <div>
+      <p begin="00:00:02.000" end="00:00:05.000">
+        <span begin="00:00:02.000" end="00:00:03.500">Lead vocal line</span>
+        <span begin="00:00:03.500" end="00:00:05.000" ttm:role="x-bg">(echoes behind)</span>
+      </p>
+    </div>
+  </body>
+</tt>

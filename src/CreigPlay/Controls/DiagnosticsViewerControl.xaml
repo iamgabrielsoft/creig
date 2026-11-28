@@ -1,0 +1,15 @@
+<UserControl x:Class="CreigPlay.Controls.DiagnosticsViewerControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,6">
+            <CheckBox Content="Record diagnostics" IsChecked="{Binding IsRecording, Mode=TwoWay}" Margin="0,0,10,0" />
+            <Button Content="Clear" Command="{Binding ClearCommand}" />
+        </StackPanel>
+        <ListBox Grid.Row="1" ItemsSource="{Binding Entries}" />
+    </Grid>
+</UserControl>

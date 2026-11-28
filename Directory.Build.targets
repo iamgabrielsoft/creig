@@ -1,0 +1,5 @@
+<Project>
+  <Target Name="PrintBuildSummary" AfterTargets="Build" Condition="'$(Configuration)' == 'Release'">
+    <Message Importance="normal" Text="Built $(MSBuildProjectName) ($(TargetFramework)) -> $(TargetPath)" />
+  </Target>
+</Project>

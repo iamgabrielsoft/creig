@@ -1,0 +1,6 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <DropShadowEffect x:Key="TokenOverlayShadow" Color="#FF000000" BlurRadius="12" ShadowDepth="0" Opacity="0.85" />
+    <DropShadowEffect x:Key="TokenPanelShadow" Color="#FF000000" BlurRadius="18" ShadowDepth="4" Opacity="0.5" />
+    <DropShadowEffect x:Key="TokenSubtleShadow" Color="#FF000000" BlurRadius="6" ShadowDepth="1" Opacity="0.35" />
+</ResourceDictionary>

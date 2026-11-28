@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 5,
+  "settings": {
+    "playbackSource": "Spotify",
+    "language": "en-US",
+    "fontSize": 34,
+    "fontFamilyName": "Segoe UI Variable",
+    "overlayWidth": 860,
+    "overlayPlacement": "Bottom",
+    "opacity": 0.95,
+    "textColor": "#38BDF8",
+    "glowEnabled": true,
+    "showNextLine": true,
+    "showTranslation": true
+  },
+  "savedAtUtc": "2025-11-01T00:00:00Z"
+}

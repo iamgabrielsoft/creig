@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "themes": [
+    { "id": "dark", "dictionary": "Themes/DarkTheme.xaml", "preview": "Assets/Themes/preview-dark.svg" },
+    { "id": "light", "dictionary": "Themes/LightTheme.xaml", "preview": "Assets/Themes/preview-light.svg" },
+    { "id": "spotify", "dictionary": "Themes/SpotifyTheme.xaml", "preview": "Assets/Themes/preview-spotify.svg" },
+    { "id": "glass", "dictionary": "Themes/GlassTheme.xaml", "preview": "Assets/Themes/preview-glass.svg" },
+    { "id": "high-contrast", "dictionary": "Themes/HighContrastTheme.xaml", "preview": "Assets/Themes/preview-high-contrast.svg" },
+    { "id": "minimal", "dictionary": "Themes/MinimalTheme.xaml", "preview": "Assets/Themes/preview-minimal.svg" },
+    { "id": "compact", "dictionary": "Themes/CompactTheme.xaml", "preview": "Assets/Themes/preview-compact.svg" },
+    { "id": "midnight", "dictionary": "Themes/MidnightTheme.xaml", "preview": "Assets/Themes/preview-midnight.svg" },
+    { "id": "sunset", "dictionary": "Themes/SunsetTheme.xaml", "preview": "Assets/Themes/preview-sunset.svg" },
+    { "id": "nord", "dictionary": "Themes/NordTheme.xaml", "preview": "Assets/Themes/preview-nord.svg" }
+  ]
+}
