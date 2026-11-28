@@ -19,7 +19,7 @@
 #define AppName       "CreigPlay"
 #define AppExeName    "CreigPlay.exe"
 #define AppPublisher  "CreigPlay"
-#define AppUrl        "https://github.com/iamgabrielsoft/creigplay"
+#define AppUrl        "https://github.com/iamgabrielsoft/creig"
 #define AppMutex      "Local\CreigPlay"
 
 ; Artifact naming: {ProductName}-{Arch}-v{Version}-{variant}.{ext}

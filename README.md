@@ -10,7 +10,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square" alt="MIT License" /></a>
   </p>
   <p>
-    <a href="https://github.com/iamgabrielsoft/creigplay/releases/latest"><strong>Download the latest release</strong></a> ·
+    <a href="https://github.com/iamgabrielsoft/creig/releases/latest"><strong>Download the latest release</strong></a> ·
     <a href="#quick-start">Quick start</a> ·
     <a href="#spotify-setup">Spotify setup</a> ·
     <a href="#development">Development</a>
@@ -40,7 +40,7 @@
 
 ### 1. Download
 
-Go to [Releases](https://github.com/iamgabrielsoft/creigplay/releases/latest) and pick the package that fits your situation:
+Go to [Releases](https://github.com/iamgabrielsoft/creig/releases/latest) and pick the package that fits your situation:
 
 | Variant | When to use it | .NET 8 Desktop Runtime |
 | :--- | :--- | :---: |
@@ -145,8 +145,8 @@ Lyric format and API references: [Karalyr docs](https://www.karalyr.com/docs), [
 ### Clone and build
 
 ```powershell
-git clone https://github.com/iamgabrielsoft/creigplay.git
-cd CreigPlay
+git clone https://github.com/iamgabrielsoft/creig.git
+cd creig
 dotnet build src/CreigPlay/CreigPlay.csproj -c Release
 ```
 
